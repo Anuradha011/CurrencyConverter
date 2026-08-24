@@ -11,7 +11,7 @@ body{
 
 .container{
     background-color: darkblue;
-    color: aliceblue;
+    color: rgb(80, 118, 152);    /* or aliceblue */
     padding: 10px;
     border-radius: 5px;
     text-align: center;
