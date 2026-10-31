@@ -42,8 +42,8 @@ body{
     font-weight: 600;
 }
 
-select:focus,
+/* select:focus,
 input:focus{
     outline: 0;
-}
+} */
  /* rgb(121, 95, 199) */
